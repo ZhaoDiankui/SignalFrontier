@@ -1,6 +1,7 @@
 # SignalFrontier Archive Index
 
-- [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 2；最新校订版）](../daily/2026/11/2026-11-29-revision-2.md) — Covera 保险经纪 Agent（$641K ARR、90+经纪机构，均为公司自述）与 Light Anchor Agent 运营品牌；Dify Enterprise v3.14.0、Alice Memory、HoMe/TASK Memory、Data Agent Semantic Atlas、PipeAxes。
+- [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 3；最新校订版）](../daily/2026/11/2026-11-29-revision-3.md) — Covera/Light Anchor 两类 Agent 商业模式；Dify Enterprise v3.14.0；Alice Memory；HoMe/TASK Memory；Data Agent Semantic Atlas/PipeAxes；补齐 RightNow、MinIO、WhiteMatter 来源与验证重点。
+- [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 2；保留）](../daily/2026/11/2026-11-29-revision-2.md) — 补入 Covera 保险经纪 Agent 的 ARR/客户/报价流程，并与 Light Anchor 的 Agent 运营品牌模式对比；revision 3 补齐 RightNow、MinIO AIStor Memory、WhiteMatter 跟踪对象的原始来源链接与验证要点。
 - [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 1；保留）](../daily/2026/11/2026-11-29.md) — 初版归档保留；revision 2 补入 Covera 保险经纪 Agent 的 ARR/客户/报价流程，并与 Light Anchor 的 Agent 运营品牌模式对比。
 
 - [2026-11-28 — AI × Data × Storage 产业与技术雷达（revision 9；最新校订版，保留 revision 8/7/6/5/4/3/2/初版）](../daily/2026/11/2026-11-28-revision-9.md) — 补充 PolarDB PostgreSQL Agentic Database GA 的 MCP、Branch、Scale-to-Zero、OSS 与多模检索架构；保留 DFly2、Anthropic、Linger、百炼 Wiki、HEAMS、会议日历和 GPU 安全观察。
