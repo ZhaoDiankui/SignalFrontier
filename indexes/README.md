@@ -1,5 +1,7 @@
 # SignalFrontier Archive Index
 
+- [2026-11-29 — AI × Data × Storage 产业与技术雷达](../daily/2026/11/2026-11-29.md) — Light Anchor Agent 运营品牌；Dify Enterprise v3.14.0 与镜像安全；Alice Memory 审批式共享记忆；HoMe/TASK Memory、Data Agent Semantic Atlas、PipeAxes 研究。
+
 - [2026-11-28 — AI × Data × Storage 产业与技术雷达（revision 9；最新校订版，保留 revision 8/7/6/5/4/3/2/初版）](../daily/2026/11/2026-11-28-revision-9.md) — 补充 PolarDB PostgreSQL Agentic Database GA 的 MCP、Branch、Scale-to-Zero、OSS 与多模检索架构；保留 DFly2、Anthropic、Linger、百炼 Wiki、HEAMS、会议日历和 GPU 安全观察。
 - [2026-11-28 — AI × Data × Storage 产业与技术雷达（revision 8；保留）](../daily/2026/11/2026-11-28-revision-8.md) — 移除未核实的 SIGMOD Tutorial 截止日期；revision 9 补充 PolarDB Agentic Database 商业版能力。
 - [2026-11-28 — AI × Data × Storage 产业与技术雷达（revision 7；保留）](../daily/2026/11/2026-11-28-revision-7.md) — 校正 NeurIPS 卫星会场日期并补充 AAAI-27 47 个 Workshop 的 Agent/安全议题；revision 8 移除未核实的 SIGMOD Tutorial 截止日期。
