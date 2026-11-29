@@ -1,3 +1,4 @@
+- [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 4；最新校订版，保留 revision 1/2/3）](../daily/2026/11/2026-11-29-revision-4.md) — QuoteMem 0.3.3 记忆证据/版本/遗忘语义与 AMLB 评测；共享推理服务侧信道和 vLLM 多租户边界；NeurIPS 2026 AgentWeave/AgentKVShift；Huawei AICS/CMS 海外节点与 SAIS '27。
 # SignalFrontier Archive Index
 
 - [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 3；最新校订版）](../daily/2026/11/2026-11-29-revision-3.md) — Covera/Light Anchor 两类 Agent 商业模式；Dify Enterprise v3.14.0；Alice Memory；HoMe/TASK Memory；Data Agent Semantic Atlas/PipeAxes；补齐 RightNow、MinIO、WhiteMatter 来源与验证重点。
