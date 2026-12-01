@@ -1,3 +1,4 @@
+- [2026-12-01 — AI × Data × Storage 产业与技术雷达（revision-2）](../daily/2026/12/2026-12-01-revision-2.md) — revision-2 补充 PODS 2027 Cycle 2 截止与 AgenticOS Workshop 46 篇录用议程；原版保留于 [revision-1](../daily/2026/12/2026-12-01.md)。
 - [2026-12-01 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-01.md) — RedMem-Store 400M 用户 Agent Memory 存储；Shirudo eBPF/TPM 运行时防护；TIMA/SRE 在线记忆与部署学习；FinWork 金融 Agent 工作台；NeurIPS/re:Invent 议题。
 - [2026-11-30 — AI × Data × Storage 产业与技术雷达](../daily/2026/11/2026-11-30.md) — Google Workspace MCP/CLI Agent 接入治理；Cloudflare Search for Agents；OS-Omni 跨平台 Computer-Use Benchmark；AgentMemory v0.9.34；Kenya ODPC Agentic AI 治理指引。
 - [2026-11-29 — AI × Data × Storage 产业与技术雷达（revision 5；最新校订版）](../daily/2026/11/2026-11-29-revision-5.md) — QuoteMem 记忆证据/遗忘语义与 AMLB 评测；阿里云、OPPO、OceanBase 等商业记忆系统榜单信号；推理服务侧信道；NeurIPS AgentWeave/AgentKVShift；Huawei AICS/CMS 与 SAIS '27。
