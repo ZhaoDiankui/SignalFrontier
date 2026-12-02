@@ -1,3 +1,4 @@
+- [2026-12-02 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-02.md) — Mint Security 3500万美元 Agent 安全平台；Cloudera Maui GA 企业数据 Agent；AISI/NCSC 自主网络攻防能力评测；RubikSQL-HB/TripleKV 学术研究；Datadog AI Control Plane。
 - [2026-12-01 — AI × Data × Storage 产业与技术雷达（revision-2）](../daily/2026/12/2026-12-01-revision-2.md) — revision-2 补充 PODS 2027 Cycle 2 截止与 AgenticOS Workshop 46 篇录用议程；原版保留于 [revision-1](../daily/2026/12/2026-12-01.md)。
 - [2026-12-01 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-01.md) — RedMem-Store 400M 用户 Agent Memory 存储；Shirudo eBPF/TPM 运行时防护；TIMA/SRE 在线记忆与部署学习；FinWork 金融 Agent 工作台；NeurIPS/re:Invent 议题。
 - [2026-11-30 — AI × Data × Storage 产业与技术雷达](../daily/2026/11/2026-11-30.md) — Google Workspace MCP/CLI Agent 接入治理；Cloudflare Search for Agents；OS-Omni 跨平台 Computer-Use Benchmark；AgentMemory v0.9.34；Kenya ODPC Agentic AI 治理指引。
