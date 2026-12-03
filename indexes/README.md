@@ -1,3 +1,4 @@
+- [2026-12-03 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-03.md) — Cloudera Maui GA 混合数据 Agent；Coforge Nuuron ADLC；Akamai Agent Security；Datadog Bits AI 与 AI Control Plane。
 - [2026-12-02 — AI × Data × Storage 产业与技术雷达（revision-2；最新校订版）](../daily/2026/12/2026-12-02-revision-2.md) — 校正学术论文检索窗口：RubikSQL-HB（11/24）与 TripleKV（11/18）归入近30日回看而非近7日新增；补充 TripleKV tool-latency predictor MAE/MAPE；原版保留于 [revision-1](../daily/2026/12/2026-12-02.md)。
 - [2026-12-02 — AI × Data × Storage 产业与技术雷达（revision-1；原版保留）](../daily/2026/12/2026-12-02.md) — 初版报告；revision-2 校正学术检索窗口并补充 TripleKV 预测器评测细节。
 - [2026-12-02 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-02.md) — Mint Security 3500万美元 Agent 安全平台；Cloudera Maui GA 企业数据 Agent；AISI/NCSC 自主网络攻防能力评测；RubikSQL-HB/TripleKV 学术研究；Datadog AI Control Plane。
