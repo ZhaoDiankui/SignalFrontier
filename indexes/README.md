@@ -1,3 +1,4 @@
+- [2026-12-07 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-07.md) — NeurIPS 2026 举办期与 Agentic Workshop；USENIX SAIS ’27 Agent 安全专门会议及 CFP；资源感知 Agent 评测议程。
 - [2026-12-06 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-06.md) — AWS Context GA 企业业务语义图谱；Google/Neo4j Gemini Context Agent；Bigtable/Firestore 自然语言与 MCP；HEAMS 记忆治理评测；NeurIPS 2026 开幕。
 - [2026-12-05 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-05.md) — Salesforce Agent Identity/共享 Memory；豆包工作 AI 同事企业开放与业务案例；BigQuery 文档智能、AI Index/FGAC；AWS AgentCore 成本观测与 Aurora 分支。
 - [2026-12-04 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-04.md) — Salesforce Agent Identity/共享 Memory GA 与企业治理；DC-Bench 决策关键记忆评测；Snowflake AI Functions 声明式部署 GA；HyperInfer/FlexKV KV Cache 研究跟踪。
