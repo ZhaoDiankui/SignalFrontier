@@ -1,3 +1,4 @@
+- [2026-12-11 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-11.md) — Snowflake Hybrid Tables 中国区 GA/Caller’s-rights 语义视图；Databricks Genie for Industries GA；Aqua Agent/MCP 运行时治理；Plasmod Agent-native DB 研究跟踪。
 - [2026-12-10 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-10.md) — Azure Storage 的 GPU/RDMA/Agent 状态持久化数据路径；Google agents-cli PR/部署身份隔离；Microsoft Agent Framework MCP 信息流标签；Dash 企业分析 Agent。
 - [2026-12-09 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-09.md) — SWE-Fuzz 通用 Coding Agent 自主 Fuzzing；Plasmod Agent Memory/State/Evidence 数据模型；NeurIPS AgenticOS、企业任务 Benchmark 与 Safety 议程。
 - [2026-12-08 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-08.md) — Saviynt Agent Identity Authority GA；Virtana 运维 Agent 权限与审计；Guidewire 保险理赔 Concierge；Plasmod Agent-native DB 预印本；Zilliz Vector Lakebase GA 背景观察。
