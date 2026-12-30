@@ -1,3 +1,4 @@
+- [2026-12-30 — AI × Data × Storage 产业与技术雷达（修订版 2）](../daily/2026/12/2026-12-30-revision-2.md) — 原简报完整保留，补查 Hacker News：Google 测试环境安全事件、fiche、SQLazy、VG、软件工厂式 Coding Agent 讨论；[原始版](../daily/2026/12/2026-12-30.md)。
 - [2026-12-30 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-30.md) — Gemini/Oracle 异构数据库访问；Solid 业务语义建模；AWS Agent Runtime 候选；Mistral Vibe 安全事件；Alma。原简报部分完成，补归档。
 - [2026-12-29 — AI × Data × Storage 产业与技术雷达（历史补编）](../daily/2026/12/2026-12-29.md) — AWS Bedrock 托管 Harness 技术说明与 Session/执行隔离；Claude Desktop 治理；DeepSeek Harness Alpha；Chiplet GPU Serving；HN gpucc。
 - [2026-12-28 — AI × Data × Storage 产业与技术雷达（历史补编）](../daily/2026/12/2026-12-28.md) — Memorix 跨 Agent 记忆；DeepSeek Harness RC；TrajectDB；长记忆数据库 Tutorial；FastAPI MCP 与 HN。
