@@ -1,3 +1,4 @@
+- [2026-12-30 — AI × Data × Storage 产业与技术雷达（修订版 4：HN 全量）](../daily/2026/12/2026-12-30-revision-4.md) — 原重点进展与深入分析保留；HN 首页、Newest、Show HN、Show New、Ask HN、Best 各30条全量收录，共180个榜单位置、160个不同帖子；[修订版 3](../daily/2026/12/2026-12-30-revision-3.md)。
 - [2026-12-30 — AI × Data × Storage 产业与技术雷达（修订版 3）](../daily/2026/12/2026-12-30-revision-3.md) — 复核 HN 首页全部 30 条，新增 Marlin 循环 KV Memory 研究为重点；补足 glibc、软件去层化、PostgreSQL 社区等热点。[修订版 2](../daily/2026/12/2026-12-30-revision-2.md) · [原始版](../daily/2026/12/2026-12-30.md)。
 - [2026-12-30 — AI × Data × Storage 产业与技术雷达（修订版 2）](../daily/2026/12/2026-12-30-revision-2.md) — 原简报完整保留，补查 Hacker News：Google 测试环境安全事件、fiche、SQLazy、VG、软件工厂式 Coding Agent 讨论；[原始版](../daily/2026/12/2026-12-30.md)。
 - [2026-12-30 — AI × Data × Storage 产业与技术雷达](../daily/2026/12/2026-12-30.md) — Gemini/Oracle 异构数据库访问；Solid 业务语义建模；AWS Agent Runtime 候选；Mistral Vibe 安全事件；Alma。原简报部分完成，补归档。
